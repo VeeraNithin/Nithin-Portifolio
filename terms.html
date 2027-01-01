@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms &amp; Conditions (EULA) — Nithin Group of Industries (NGI)</title>
+  <meta name="description" content="Official Software End-User License Agreement (EULA), Payment & License Guard Policy, and Terms of Service for Nithin Group of Industries (NGI) software suites and client applications." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0e1525;
+      --surface-2: #131c31;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #22c55e;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.10), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(7, 11, 20, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      font-size: 15px;
+    }
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      color: #fff;
+      font-weight: 800;
+      font-size: 13px;
+    }
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn:hover { border-color: var(--accent); background: var(--surface-2); }
+    .btn-primary {
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      border-color: transparent;
+      color: #fff;
+    }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    .hero {
+      background: linear-gradient(180deg, rgba(14, 21, 37, 0.96), rgba(14, 21, 37, 0.72));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.22;
+      color: #f8fafc;
+    }
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 760px;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      font-size: 13px;
+      color: var(--muted);
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .meta-row strong { color: #f1f5f9; }
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 26px;
+    }
+    .hl-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .hl-card .hl-label {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .hl-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+    .toc-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0 0 10px;
+    }
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 6px 18px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .toc-grid a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 13.5px;
+      display: inline-block;
+      padding: 3px 0;
+    }
+    .toc-grid a:hover { color: var(--accent); }
+    .clause {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+      scroll-margin-top: 84px;
+    }
+    .clause h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .clause-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .clause p { margin: 0 0 10px; color: #cbd5e1; font-size: 14.5px; }
+    .clause p:last-child { margin-bottom: 0; }
+    .clause ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 14.5px;
+    }
+    .clause li { margin-bottom: 7px; }
+    .clause li:last-child { margin-bottom: 0; }
+    .notice {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.30);
+      color: #fde68a;
+      font-size: 13.5px;
+    }
+    .contact-card {
+      margin-top: 28px;
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.12), rgba(37, 99, 235, 0.10));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 14px;
+      padding: 24px 26px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .contact-card h3 { margin: 0 0 6px; font-size: 17px; color: #f8fafc; }
+    .contact-card p { margin: 0; font-size: 14px; color: #cbd5e1; }
+    .contact-card a { color: var(--accent); text-decoration: none; }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media print {
+      body { background: #fff; color: #111827; }
+      .topbar, .top-actions, .toc { display: none !important; }
+      .hero, .hl-card, .clause, .contact-card {
+        background: #fff !important;
+        border: 1px solid #d1d5db !important;
+        color: #111827 !important;
+        break-inside: avoid;
+      }
+      h1, h2, h3, .meta-row strong { color: #111827 !important; }
+      p, li, .subtitle, .meta-row { color: #374151 !important; }
+      .notice { background: #fffbeb !important; color: #92400e !important; border-color: #f59e0b !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-badge">NGI</span>
+        <span>Nithin Group of Industries — Legal &amp; License Terms</span>
+      </a>
+      <div class="top-actions">
+        <a class="btn" href="/">← Portfolio</a>
+        <a class="btn" href="https://ngiai.me" target="_blank" rel="noopener">ngiai.me</a>
+        <button class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill">Official EULA &amp; Terms of Service</span>
+      <h1>Software End-User License Agreement &amp; Client Terms</h1>
+      <p class="subtitle">
+        These Terms &amp; Conditions govern the installation, activation, and use of all desktop applications,
+        installable PWAs, billing systems (including <strong>MEDIYODHA™ Healthcare Software Suite</strong>),
+        and custom software solutions developed and licensed by <strong>Nithin Group of Industries (NGI)</strong>.
+      </p>
+      <div class="meta-row">
+        <div><strong>Licensor:</strong> Nithin Group of Industries (NGI)</div>
+        <div><strong>Jurisdiction:</strong> Kakinada, Andhra Pradesh, India</div>
+        <div><strong>Effective Date:</strong> January 1, 2027</div>
+        <div><strong>Version:</strong> 4.1</div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Key Highlights">
+      <div class="hl-card">
+        <div class="hl-label">Client Data Ownership</div>
+        <p>100% of your invoices, patient/OP logs, stock, and party ledgers belong solely to your organization.</p>
+      </div>
+      <div class="hl-card">
+        <div class="hl-label">Zero Monthly Server Fees</div>
+        <p>Local-first architecture with Daily Excel backups and optional sync to your own Google Sheet.</p>
+      </div>
+      <div class="hl-card">
+        <div class="hl-label">NGI License Guard</div>
+        <p>Provisional access with 3-day offline grace until full payment; permanent Lifetime Key upon final clearance.</p>
+      </div>
+      <div class="hl-card">
+        <div class="hl-label">Clear Legal Protection</div>
+        <p>No unauthorized reselling or reverse engineering; governed under Indian law (Kakinada, AP).</p>
+      </div>
+    </section>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <div class="toc-title">Quick Navigation</div>
+      <ul class="toc-grid">
+        <li><a href="#grant">1. Grant of License &amp; Authorized Use</a></li>
+        <li><a href="#ip">2. Intellectual Property &amp; Data Ownership</a></li>
+        <li><a href="#payment">3. Payment, Provisional Mode &amp; Lifetime Key</a></li>
+        <li><a href="#restrictions">4. Strict Usage Restrictions</a></li>
+        <li><a href="#data">5. Local Storage, Daily Excel &amp; Sealed API Keys</a></li>
+        <li><a href="#compliance">6. Regulatory, Tax (GST/ITR) &amp; Clinical Compliance</a></li>
+        <li><a href="#support">7. Support, Warranty &amp; Optional AMC</a></li>
+        <li><a href="#liability">8. Limitation of Liability</a></li>
+        <li><a href="#termination">9. Suspension &amp; Termination</a></li>
+        <li><a href="#law">10. Governing Law &amp; Acceptance</a></li>
+      </ul>
+    </nav>
+
+    <section class="clause" id="grant">
+      <h2><span class="clause-num">1</span> Grant of License &amp; Authorized Use</h2>
+      <p>
+        Subject to full compliance with this Agreement and timely payment of agreed fees,
+        <strong>Nithin Group of Industries (NGI)</strong> grants the authorized client ("Licensee") a limited,
+        non-exclusive, non-transferable, revocable license to install and operate the delivered software
+        (including multi-office healthcare suites such as Pharmacy Counter, Clinic &amp; OP Desk,
+        Wholesale Agency B2B, and Master Admin) strictly for the Licensee's own internal business operations.
+      </p>
+    </section>
+
+    <section class="clause" id="ip">
+      <h2><span class="clause-num">2</span> Intellectual Property &amp; Data Ownership</h2>
+      <ul>
+        <li><strong>Software IP (Owned by NGI):</strong> All source code, architecture, UI/UX design, keyboard navigation engine, barcode/invoice templates, Daily Excel automation engine, and NGI License Guard modules remain the exclusive intellectual property of Nithin Group of Industries (NGI).</li>
+        <li><strong>Business Data (Owned by Client):</strong> All billing records, patient/OP registers, inventory items, GST invoices, and party ledgers entered into the software remain the sole and exclusive property of the Licensee.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="payment">
+      <h2><span class="clause-num">3</span> Payment, Provisional Mode &amp; Lifetime Activation (NGI Guard)</h2>
+      <ul>
+        <li><strong>Provisional Access:</strong> Until 100% of the agreed project fee is received, the software operates in NGI License Guard Provisional Mode with periodic online verification and a <strong>3-day offline grace period</strong>.</li>
+        <li><strong>Payment Protection:</strong> If agreed payment milestones remain unpaid past the due date and grace period, NGI reserves the right to remotely pause or lock software access until outstanding dues are cleared.</li>
+        <li><strong>Lifetime Activation:</strong> Upon receipt of full and final payment, NGI issues a permanent <strong>Lifetime Activation Key</strong> (entered via <code>Ctrl + Shift + L</code>), unlocking uninterrupted offline and online usage for that licensed version with <strong>zero recurring monthly hosting or server fees</strong>.</li>
+      </ul>
+      <div class="notice">
+        <strong>Note:</strong> Pausing access due to overdue payment does not delete your local records or Daily Excel backups; access resumes immediately once dues are settled.
+      </div>
+    </section>
+
+    <section class="clause" id="restrictions">
+      <h2><span class="clause-num">4</span> Strict Usage Restrictions</h2>
+      <p>The Licensee shall NOT, directly or indirectly:</p>
+      <ul>
+        <li>Resell, rent, lease, sub-license, distribute, or share the installer, license key, or software with any third-party clinic, pharmacy, agency, or business;</li>
+        <li>Copy, modify, decompile, disassemble, or reverse-engineer any part of the software;</li>
+        <li>Tamper with, disable, or attempt to bypass NGI License Guard or license verification mechanisms;</li>
+        <li>Remove or obscure NGI developer attribution or copyright notices.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="data">
+      <h2><span class="clause-num">5</span> Local Storage, Daily Excel Backups &amp; Sealed API Keys</h2>
+      <ul>
+        <li><strong>Local-First Operation:</strong> Operational data is stored locally on the Licensee's machine, with automatic Daily Excel workbooks saved to <code>Documents\MEDIYODHA_Daily_Excel\</code> (for desktop installations) and optional sync to the Licensee's own Google Sheet.</li>
+        <li><strong>Write-Once Sealed API Keys:</strong> Any third-party API keys (such as AI bill-scanning keys) configured in Master Admin Settings are stored locally on the Licensee's device. NGI never collects, views, or transmits the Licensee's sealed keys or patient data.</li>
+        <li><strong>Backup Responsibility:</strong> The Licensee is solely responsible for maintaining periodic external backups (USB drive, Google Drive, or Google Sheet sync). NGI is not liable for data loss caused by PC hardware failure, OS formatting, power surges, malware/ransomware, or accidental user deletion.</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="compliance">
+      <h2><span class="clause-num">6</span> Regulatory, Tax (GST/ITR) &amp; Clinical Compliance</h2>
+      <p>
+        GST invoices, HSN/GSTR/ITR summaries, Drug License headers, batch/expiry alerts, and clinical prescriptions
+        are generated strictly from data entered by the Licensee and its staff. The Licensee, along with its
+        pharmacists, doctors, and Chartered Accountant, remains solely responsible for verifying the accuracy and
+        statutory compliance of all tax filings, drug schedules, and medical records.
+      </p>
+    </section>
+
+    <section class="clause" id="support">
+      <h2><span class="clause-num">7</span> Support, Warranty &amp; Optional AMC</h2>
+      <ul>
+        <li>The software is provided <strong>"AS IS"</strong> following client user-acceptance testing (UAT) and handover.</li>
+        <li>Critical bug fixes within the agreed initial handover support period are provided by NGI at no additional charge.</li>
+        <li>New custom features, extra modules, third-party hardware/printer/barcode scanner repairs, Windows OS troubleshooting, or major version upgrades are outside initial delivery scope and may be availed separately or under an optional Annual Maintenance Contract (AMC).</li>
+      </ul>
+    </section>
+
+    <section class="clause" id="liability">
+      <h2><span class="clause-num">8</span> Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, NGI shall not be liable for any indirect, incidental,
+        consequential, or business-interruption damages, loss of profits, or data loss arising from the use or
+        inability to use the software. In any event, NGI's maximum aggregate liability shall not exceed the total
+        software license fee actually paid by the Licensee to NGI for the specific licensed version.
+      </p>
+    </section>
+
+    <section class="clause" id="termination">
+      <h2><span class="clause-num">9</span> Suspension &amp; Termination</h2>
+      <p>
+        NGI may suspend or terminate the license if the Licensee materially breaches this Agreement (including
+        unauthorized redistribution, tampering with license protection, or non-payment of agreed fees). Upon
+        termination, the Licensee must cease using and uninstall all copies of the software.
+      </p>
+    </section>
+
+    <section class="clause" id="law">
+      <h2><span class="clause-num">10</span> Governing Law, Jurisdiction &amp; Acceptance</h2>
+      <p>
+        This Agreement is governed by and construed in accordance with the laws of India. Any dispute arising under
+        or in connection with this Agreement shall be subject to the exclusive jurisdiction of the competent courts
+        in <strong>Kakinada, Andhra Pradesh, India</strong>.
+      </p>
+      <p>
+        Installing, clicking <strong>"I Agree"</strong> in the setup wizard, activating a license key, or using any
+        NGI software suite constitutes full and binding acceptance of all Terms &amp; Conditions stated on this page.
+      </p>
+    </section>
+
+    <section class="contact-card">
+      <div>
+        <h3>Questions or Support?</h3>
+        <p>
+          <strong>Nithin Group of Industries (NGI)</strong> · Andhra Pradesh, India<br />
+          Phone / WhatsApp: <a href="tel:+918187827567">+91 81878 27567</a> ·
+          Email: <a href="mailto:nithingv524@gmail.com">nithingv524@gmail.com</a>
+        </p>
+      </div>
+      <div class="top-actions">
+        <a class="btn" href="https://ngiai.me" target="_blank" rel="noopener">Visit ngiai.me</a>
+        <a class="btn btn-primary" href="/">Back to Portfolio</a>
+      </div>
+    </section>
+
+    <footer>
+      Copyright &copy; 2026–2027 Nithin Group of Industries (NGI). All Rights Reserved.
+    </footer>
+  </main>
+</body>
+</html>
